@@ -1,0 +1,6 @@
+{
+  "name": "Сэми: Дзен-Швейцар",
+  "description": "Игровой прототип арены с героем Сэми — Дзен-Швейцаром: рикошетящий от стен бархатный хук-карабин, облако Сладкого Угара с драже и ульта Обслуживание Люкс.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
